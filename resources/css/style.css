@@ -1,0 +1,41 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: normal;
+}
+
+h2 {
+  font-size: 42px;
+  font-weight: 300;
+}
+
+a {
+  color: aquamarine;
+  font-size: 16px;
+}
+
+p {
+  color: gray;
+  font-size: 21px;
+}
+
+video {
+  display: block;
+  width: 404px;
+  margin: 20px auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+footer p {
+  text-align: right;
+  font-size: 21px;
+}
